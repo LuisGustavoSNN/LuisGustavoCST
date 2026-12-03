@@ -14,8 +14,8 @@
 
 ## Stats
 
-![Profile views](https://komarev.com/ghpvc/?username=LuisGustavoCst&color=00ff41&abbreviated=true)
-![GitHub followers](https://img.shields.io/github/followers/LuisGustavoCst?style=flat&logo=github&logoColor=00ff41&color=00ff41)
+![Profile views](https://komarev.com/ghpvc/?username=LuisGustavoSNN&color=00ff41&abbreviated=true)
+![GitHub followers](https://img.shields.io/github/followers/LuisGustavoSNN?style=flat&logo=github&logoColor=00ff41&color=00ff41)
 
 ---
 
@@ -23,7 +23,7 @@
 
 ```
        OS  :  Windows 10, Ubuntu Linux
-Languages  :  HTML, CSS, Python, JavaScript
+Languages  :  HTML, CSS, Python, JavaScript, Java
    Editor  :  VS Code
     Motto  :  i lost my mind....
 
@@ -65,8 +65,8 @@ i dray this...
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/-GitHub-00ff41?style=flat&logo=github&logoColor=000)](https://github.com/LuisGustavoCst)
-[![Instagram](https://img.shields.io/badge/-Instagram-00ff41?style=flat&logo=instagram&logoColor=000)](https://instagram.com/q4ek__)
-[![Steam](https://img.shields.io/badge/-Steam-00ff41?style=flat&logo=steam&logoColor=000)](https://steamcommunity.com/id/bloodzord)
+[![GitHub](https://img.shields.io/badge/-GitHub-00ff41?style=flat&logo=github&logoColor=000)](https://github.com/LuisGustavoSNN)
+[![Instagram](https://img.shields.io/badge/-Instagram-00ff41?style=flat&logo=instagram&logoColor=000)](https://instagram.com/namik4zze)
+[![Steam](https://img.shields.io/badge/-Steam-00ff41?style=flat&logo=steam&logoColor=000)](https://steamcommunity.com/id/lu1sGTX)
 
 </div>
