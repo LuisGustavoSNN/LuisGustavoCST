@@ -24,7 +24,7 @@
 ```
        OS  :  Windows 10, Ubuntu Linux
 Languages  :  HTML, CSS, Python, JavaScript, Java
-   Editor  :  VS Code
+   Editor  :  VS Code, Intellij
     Motto  :  i lost my mind....
 
 ```
