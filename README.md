@@ -48,6 +48,7 @@ i dray this...
 <div>
 
 ![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=000)
+![Java](https://img.shields.io/badge/Java-00ff41?style=for-the-badge&logo=openjdk&logoColor=000)
 
 </div>
 
